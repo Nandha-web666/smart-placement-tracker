@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+python-multipart
+pydantic
+openai
+sentence-transformers
+pymupdf
+endee
